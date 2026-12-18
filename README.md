@@ -39,9 +39,18 @@ Python • Machine Learning
 ### Machine Failure Detection
 
 
-Python • Machine Learning
+Python • Machine Learning • Data Analysis • Streamlit • Predictive Modeling
 [🚀 Live Demo — Try the App](https://machinefailuredetection-ajqrzvggemkdu4nkpkbyra.streamlit.app/) .
 [View Source Code](https://github.com/shikshatiwari598-star/Machine_Failure_Detection/blob/main/app.py)
+
+
+### Hand-Gesture-AI-3D-Particles
+
+
+Python • Computer Vision • MediaPipe • OpenCV • Pygame • 3D Graphics
+[🎥 Watch Project Demo](https://www.linkedin.com/feed/update/urn:li:activity:7533604624600264704/) .
+[View Source Code](https://github.com/shikshatiwari598-star/Hand-Gesture-AI-3D-Particles/tree/main)
+
 
 
 ⭐ Thanks for visiting my profile!
