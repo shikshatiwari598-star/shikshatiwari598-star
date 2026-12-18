@@ -36,4 +36,12 @@ Python • Machine Learning
 
 ---
 
+### Machine Failure Detection
+
+
+Python • Machine Learning
+[🚀 Live Demo — Try the App](https://machinefailuredetection-ajqrzvggemkdu4nkpkbyra.streamlit.app/) .
+[View Source Code](https://github.com/shikshatiwari598-star/Machine_Failure_Detection/blob/main/app.py)
+
+
 ⭐ Thanks for visiting my profile!
