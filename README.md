@@ -43,6 +43,7 @@ Python • Machine Learning • Data Analysis • Streamlit • Predictive Model
 [🚀 Live Demo — Try the App](https://machinefailuredetection-ajqrzvggemkdu4nkpkbyra.streamlit.app/) .
 [View Source Code](https://github.com/shikshatiwari598-star/Machine_Failure_Detection/blob/main/app.py)
 
+---
 
 ### Hand-Gesture-AI-3D-Particles
 
